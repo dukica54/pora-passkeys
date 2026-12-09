@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">PORA Passkeys</string>
+    <string name="title">Prijava brez gesla</string>
+    <string name="subtitle">Credential Manager + Passkeys (FIDO2 / WebAuthn)</string>
+    <string name="rp_id_label">Domena (rpId): %1$s</string>
+    <string name="hint_username">Uporabniško ime</string>
+    <string name="btn_register">Ustvari passkey</string>
+    <string name="btn_login">Prijava s passkeyjem</string>
+    <string name="btn_logout">Odjava</string>
+    <string name="section_errors">Demonstracija napak</string>
+    <string name="btn_replay">Replay napad</string>
+    <string name="btn_reset_server">Ponastavi strežnik</string>
+    <string name="section_log">Dnevnik (kaj se dogaja v ozadju)</string>
+    <string name="btn_clear_log">Počisti</string>
+    <string name="server_users">Uporabniki na strežniku: %1$s</string>
+    <string name="status_logged_out">Niste prijavljeni.</string>
+    <string name="status_registered">Passkey za \"%1$s\" ustvarjen. Zdaj se lahko prijavite.</string>
+    <string name="status_logged_in">Prijavljeni ste kot \"%1$s\".</string>
+    <string name="status_server_reset">Strežnik ponastavljen. Poskusite se prijaviti s starim passkeyjem.</string>
+    <string name="status_unsupported">Passkeyji zahtevajo Android 9 (API 28) ali novejši.</string>
+    <string name="error_username_empty">Vnesite uporabniško ime</string>
+    <string name="error_replay_no_login">Najprej se uspešno prijavite, nato poskusite replay napad.</string>
+</resources>

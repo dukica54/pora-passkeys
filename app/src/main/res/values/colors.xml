@@ -1,0 +1,9 @@
+<resources>
+    <color name="brand">#3D5AFE</color>
+    <color name="status_ok">#C8E6C9</color>
+    <color name="status_error">#FFCDD2</color>
+    <color name="status_info">#E3E8FF</color>
+    <color name="status_text">#1B1B1F</color>
+    <color name="log_background">#1E1E1E</color>
+    <color name="log_text">#C8FFC8</color>
+</resources>
