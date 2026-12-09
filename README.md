@@ -173,6 +173,7 @@ Vse izjeme so obravnavane v [`PasskeyErrors.kt`](app/src/main/java/com/example/p
 |---|---|---|
 | Prazno uporabniško ime | validacija (`TextInputLayout.error`) | klikni *Ustvari passkey* brez imena |
 | Uporabnik zapre sistemsko okno | `CreateCredentialCancellationException` / `GetCredentialCancellationException` | v oknu klikni nazaj / *Cancel* |
+| Uporabnik predolgo ne potrdi (60 s) | `CreateCredentialCustomException` – *"[15] Flow has timed out"* | odpri okno in počakaj |
 | Na napravi ni passkeyja | `NoCredentialException` | *Prijava* pred prvo registracijo |
 | Uporabnik že ima passkey | `CreatePublicKeyCredentialDomException` (`InvalidStateError`) | dvakrat registriraj isto ime |
 | Domena ne zaupa aplikaciji | `CreatePublicKeyCredentialDomException` (`SecurityError`) | spremeni `RP_ID` ali odstrani paket iz `assetlinks.json` |
